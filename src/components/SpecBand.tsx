@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
+import Odometer from './Odometer';
 import { certs, badgeGroups, stations } from '../data/portfolio';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -13,39 +14,27 @@ const specs = [
   { value: badgeGroups.reduce((n, g) => n + g.items.length, 0), label: 'Tools in the stack', note: 'cloud · detection · AppSec' },
 ];
 
-/** Apple-style "spec sheet": oversized numbers that count up and catch a light sweep on scroll. */
+/** Apple-style "spec sheet": oversized odometer numerals that roll in and catch a light sweep on scroll. */
 const SpecBand: React.FC = () => {
   const rootRef = useRef<HTMLElement>(null);
 
   useGSAP(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
 
     gsap.utils.toArray<HTMLElement>('.spec-num').forEach((el) => {
-      const end = Number(el.dataset.value);
-      if (reduced) { el.textContent = String(end); return; }
-
-      const counter = { v: 0 };
-      el.textContent = '0';
-      gsap.to(counter, {
-        v: end,
-        ease: 'power1.out',
-        snap: { v: 1 },
-        onUpdate: () => { el.textContent = String(counter.v); },
-        scrollTrigger: { trigger: el, start: 'top 88%', end: 'top 50%', scrub: true },
-      });
-      gsap.fromTo(el, { backgroundPosition: '100% 0' }, {
+      const digits = el.querySelectorAll<HTMLElement>('.spec-num-digit');
+      gsap.fromTo(digits, { backgroundPosition: '100% 0' }, {
         backgroundPosition: '0% 0',
         ease: 'none',
         scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: true },
       });
     });
 
-    if (!reduced) {
-      gsap.fromTo('.spec-item', { opacity: 0, y: 40 }, {
-        opacity: 1, y: 0, stagger: 0.12, duration: 0.9, ease: 'expo.out',
-        scrollTrigger: { trigger: rootRef.current, start: 'top 80%', toggleActions: 'play none none reverse' },
-      });
-    }
+    gsap.fromTo('.spec-item', { opacity: 0, y: 40 }, {
+      opacity: 1, y: 0, stagger: 0.12, duration: 0.9, ease: 'expo.out',
+      scrollTrigger: { trigger: rootRef.current, start: 'top 80%', toggleActions: 'play none none reverse' },
+    });
   }, { scope: rootRef });
 
   return (
@@ -60,7 +49,7 @@ const SpecBand: React.FC = () => {
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-gray-500 mb-3">{s.label}</p>
             <p className="spec-num font-black leading-none tabular-nums" data-value={s.value}
               aria-label={`${s.value} ${s.label}`}>
-              {s.value}
+              <Odometer value={s.value} pad={1} suffix="" className="" digitClassName="spec-num-digit" />
             </p>
             <p className="mt-4 text-gray-400 text-base md:text-lg font-light">{s.note}</p>
           </div>

@@ -275,6 +275,9 @@ html.lenis, html.lenis body {
 .spec-num {
   font-size: clamp(5rem, 13vw, 10.5rem);
   letter-spacing: -0.04em;
+  filter: drop-shadow(0 0 15px rgb(0 255 102 / .25));
+}
+.spec-num-digit {
   background: linear-gradient(90deg,
     var(--color-accent) 0%, var(--color-accent) 38%,
     #c8ffdc 50%,
@@ -284,7 +287,6 @@ html.lenis, html.lenis body {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0 15px rgb(0 255 102 / .25));
 }
 
 /* ─── Navbar: page-progress hairline + active-section marker ─────────────── */

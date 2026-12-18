@@ -1,16 +1,16 @@
-# Graph Report - harshagv.github.io  (2026-10-29)
+# Graph Report - harshagv.github.io  (2026-12-19)
 
 ## Corpus Check
-- 50 files · ~125,724 words
+- 55 files · ~128,045 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 365 nodes · 339 edges · 33 communities (25 shown, 8 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- 399 nodes · 390 edges · 34 communities (28 shown, 6 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e30c8473`
+- Built from commit: `f097a184`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -46,6 +46,7 @@
 - [[_COMMUNITY_Community 30|Community 30]]
 - [[_COMMUNITY_Community 31|Community 31]]
 - [[_COMMUNITY_Community 32|Community 32]]
+- [[_COMMUNITY_Community 33|Community 33]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `compilerOptions` - 20 edges
@@ -60,17 +61,22 @@
 10. `AI, LLM, and Agent Hunting` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `initGlobeDirector()` --calls--> `build`  [INFERRED]
+  src/motion/globeDirector.ts → package.json
 
-## Communities (33 total, 8 thin omitted)
+## Communities (34 total, 6 thin omitted)
+
+### Community 0 - "Community 0"
+Cohesion: 0.11
+Nodes (4): textToType, SOCIALS, FramerSplitTextProps, fmt
 
 ### Community 1 - "Community 1"
-Cohesion: 0.06
-Nodes (5): stations, SUN_DIRECTION, SUN_POSITION, HEX_RINGS, THREAT_LABELS
+Cohesion: 0.10
+Nodes (4): HEX_RINGS, THREAT_LABELS, initScrollPolish(), NAV_SECTIONS
 
 ### Community 2 - "Community 2"
-Cohesion: 0.09
-Nodes (22): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, @types/node, @types/react (+14 more)
+Cohesion: 0.08
+Nodes (23): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, @types/node, @types/react (+15 more)
 
 ### Community 3 - "Community 3"
 Cohesion: 0.09
@@ -109,8 +115,8 @@ Cohesion: 0.17
 Nodes (11): Application-state and device-lifecycle attack classes (subagent_type: `general`), code:block1 (- Establish the realistic local or remote-content attacker: ), Core discipline (include in every agent prompt for this domain), Deep-link, callback, and navigation attack classes (subagent_type: `general`), Desktop, Mobile, and Local IPC Hunting, Local IPC and exported-component attack classes (subagent_type: `general`), Privileged-helper and local-file attack classes (subagent_type: `general`), Universal moves (apply across the above) (+3 more)
 
 ### Community 15 - "Community 15"
-Cohesion: 0.29
-Nodes (3): badges, certs, OdometerProps
+Cohesion: 0.13
+Nodes (10): badges, certs, stations, DIGITS, OdometerProps, specs, Badge, badgeGroups (+2 more)
 
 ### Community 17 - "Community 17"
 Cohesion: 0.17
@@ -156,24 +162,32 @@ Nodes (4): $comment, items, oneOf, type
 Cohesion: 0.50
 Nodes (3): Codebase Architecture Graph, code:mermaid (graph TD), Matrix Breakdown
 
+### Community 32 - "Community 32"
+Cohesion: 0.09
+Nodes (10): SUN_DIRECTION, SUN_POSITION, DESKTOP_HERO, globe, Leg, LEGS, MOBILE_HERO, MOBILE_LEGS (+2 more)
+
+### Community 33 - "Community 33"
+Cohesion: 0.29
+Nodes (4): NOISE, principles, RESOURCES, SIGNAL_PATH
+
 ## Knowledge Gaps
-- **219 isolated node(s):** `tsBuildInfoFile`, `target`, `lib`, `module`, `types` (+214 more)
+- **232 isolated node(s):** `tsBuildInfoFile`, `target`, `lib`, `module`, `types` (+227 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **8 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `dependencies` connect `Community 6` to `Community 2`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Why does `initGlobeDirector()` connect `Community 2` to `Community 32`, `Community 1`?**
+  _High betweenness centrality (0.056) - this node is a cross-community bridge._
 - **What connects `tsBuildInfoFile`, `target`, `lib` to the rest of the system?**
-  _219 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _232 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.05555555555555555 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
 - **Should `Community 2` be split into smaller, more focused modules?**
-  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
 - **Should `Community 3` be split into smaller, more focused modules?**
   _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
 - **Should `Community 4` be split into smaller, more focused modules?**

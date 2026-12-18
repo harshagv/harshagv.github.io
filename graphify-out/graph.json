@@ -862,7 +862,7 @@
       "label": "App()",
       "file_type": "code",
       "source_file": "src/App.tsx",
-      "source_location": "L23",
+      "source_location": "L29",
       "id": "src_app_app",
       "community": 1,
       "norm_label": "app()"
@@ -875,6 +875,132 @@
       "id": "src_main_tsx",
       "community": 1,
       "norm_label": "main.tsx"
+    },
+    {
+      "label": "scrollPolish.ts",
+      "file_type": "code",
+      "source_file": "src/motion/scrollPolish.ts",
+      "source_location": "L1",
+      "id": "src_motion_scrollpolish_ts",
+      "community": 1,
+      "norm_label": "scrollpolish.ts"
+    },
+    {
+      "label": "NAV_SECTIONS",
+      "file_type": "code",
+      "source_file": "src/motion/scrollPolish.ts",
+      "source_location": "L7",
+      "id": "motion_scrollpolish_nav_sections",
+      "community": 1,
+      "norm_label": "nav_sections"
+    },
+    {
+      "label": "initScrollPolish()",
+      "file_type": "code",
+      "source_file": "src/motion/scrollPolish.ts",
+      "source_location": "L19",
+      "id": "motion_scrollpolish_initscrollpolish",
+      "community": 1,
+      "norm_label": "initscrollpolish()"
+    },
+    {
+      "label": "globeDirector.ts",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L1",
+      "id": "src_motion_globedirector_ts",
+      "community": 32,
+      "norm_label": "globedirector.ts"
+    },
+    {
+      "label": "globe",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L11",
+      "id": "motion_globedirector_globe",
+      "community": 32,
+      "norm_label": "globe"
+    },
+    {
+      "label": "scrollState",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L26",
+      "id": "motion_globedirector_scrollstate",
+      "community": 32,
+      "norm_label": "scrollstate"
+    },
+    {
+      "label": "Pose",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L32",
+      "id": "motion_globedirector_pose",
+      "community": 32,
+      "norm_label": "pose"
+    },
+    {
+      "label": "Leg",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L33",
+      "id": "motion_globedirector_leg",
+      "community": 32,
+      "norm_label": "leg"
+    },
+    {
+      "label": "LEGS",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L37",
+      "id": "motion_globedirector_legs",
+      "community": 32,
+      "norm_label": "legs"
+    },
+    {
+      "label": "MOBILE_HERO",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L47",
+      "id": "motion_globedirector_mobile_hero",
+      "community": 32,
+      "norm_label": "mobile_hero"
+    },
+    {
+      "label": "MOBILE_LEGS",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L48",
+      "id": "motion_globedirector_mobile_legs",
+      "community": 32,
+      "norm_label": "mobile_legs"
+    },
+    {
+      "label": "DESKTOP_HERO",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L54",
+      "id": "motion_globedirector_desktop_hero",
+      "community": 32,
+      "norm_label": "desktop_hero"
+    },
+    {
+      "label": "initGlobeDirector()",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L57",
+      "id": "motion_globedirector_initglobedirector",
+      "community": 2,
+      "norm_label": "initglobedirector()"
+    },
+    {
+      "label": "legBefore()",
+      "file_type": "code",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L95",
+      "id": "motion_globedirector_legbefore",
+      "community": 32,
+      "norm_label": "legbefore()"
     },
     {
       "label": "FramerSplitText.tsx",
@@ -945,7 +1071,7 @@
       "source_file": "src/components/Navbar.tsx",
       "source_location": "L1",
       "id": "src_components_navbar_tsx",
-      "community": 0,
+      "community": 16,
       "norm_label": "navbar.tsx"
     },
     {
@@ -954,7 +1080,7 @@
       "source_file": "src/components/Navbar.tsx",
       "source_location": "L6",
       "id": "components_navbar_navbar",
-      "community": 0,
+      "community": 16,
       "norm_label": "navbar()"
     },
     {
@@ -963,17 +1089,17 @@
       "source_file": "src/components/Experience.tsx",
       "source_location": "L1",
       "id": "src_components_experience_tsx",
-      "community": 1,
+      "community": 15,
       "norm_label": "experience.tsx"
     },
     {
-      "label": "stations",
+      "label": "spotlight()",
       "file_type": "code",
       "source_file": "src/components/Experience.tsx",
-      "source_location": "L8",
-      "id": "components_experience_stations",
-      "community": 1,
-      "norm_label": "stations"
+      "source_location": "L11",
+      "id": "components_experience_spotlight",
+      "community": 15,
+      "norm_label": "spotlight()"
     },
     {
       "label": "Experience()",
@@ -981,8 +1107,71 @@
       "source_file": "src/components/Experience.tsx",
       "source_location": "L18",
       "id": "components_experience_experience",
-      "community": 1,
+      "community": 15,
       "norm_label": "experience()"
+    },
+    {
+      "label": "RiskTour.tsx",
+      "file_type": "code",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L1",
+      "id": "src_components_risktour_tsx",
+      "community": 33,
+      "norm_label": "risktour.tsx"
+    },
+    {
+      "label": "principles",
+      "file_type": "code",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L8",
+      "id": "components_risktour_principles",
+      "community": 33,
+      "norm_label": "principles"
+    },
+    {
+      "label": "NOISE",
+      "file_type": "code",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L32",
+      "id": "components_risktour_noise",
+      "community": 33,
+      "norm_label": "noise"
+    },
+    {
+      "label": "SIGNAL_PATH",
+      "file_type": "code",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L37",
+      "id": "components_risktour_signal_path",
+      "community": 33,
+      "norm_label": "signal_path"
+    },
+    {
+      "label": "RESOURCES",
+      "file_type": "code",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L39",
+      "id": "components_risktour_resources",
+      "community": 33,
+      "norm_label": "resources"
+    },
+    {
+      "label": "RiskVisual()",
+      "file_type": "code",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L51",
+      "id": "components_risktour_riskvisual",
+      "community": 33,
+      "norm_label": "riskvisual()"
+    },
+    {
+      "label": "RiskTour()",
+      "file_type": "code",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L133",
+      "id": "components_risktour_risktour",
+      "community": 33,
+      "norm_label": "risktour()"
     },
     {
       "label": "SplitText.tsx",
@@ -1017,7 +1206,7 @@
       "source_file": "src/components/MagneticButton.tsx",
       "source_location": "L1",
       "id": "src_components_magneticbutton_tsx",
-      "community": 0,
+      "community": 16,
       "norm_label": "magneticbutton.tsx"
     },
     {
@@ -1026,7 +1215,7 @@
       "source_file": "src/components/MagneticButton.tsx",
       "source_location": "L5",
       "id": "components_magneticbutton_magneticbuttonprops",
-      "community": 0,
+      "community": 16,
       "norm_label": "magneticbuttonprops"
     },
     {
@@ -1035,7 +1224,7 @@
       "source_file": "src/components/MagneticButton.tsx",
       "source_location": "L12",
       "id": "components_magneticbutton_magneticbutton",
-      "community": 0,
+      "community": 16,
       "norm_label": "magneticbutton()"
     },
     {
@@ -1080,7 +1269,7 @@
       "source_file": "src/components/SessionKey.tsx",
       "source_location": "L1",
       "id": "src_components_sessionkey_tsx",
-      "community": 0,
+      "community": 16,
       "norm_label": "sessionkey.tsx"
     },
     {
@@ -1089,7 +1278,7 @@
       "source_file": "src/components/SessionKey.tsx",
       "source_location": "L8",
       "id": "components_sessionkey_hx",
-      "community": 0,
+      "community": 16,
       "norm_label": "hx()"
     },
     {
@@ -1098,7 +1287,7 @@
       "source_file": "src/components/SessionKey.tsx",
       "source_location": "L10",
       "id": "components_sessionkey_sessionkey",
-      "community": 0,
+      "community": 16,
       "norm_label": "sessionkey()"
     },
     {
@@ -1120,12 +1309,39 @@
       "norm_label": "lockon()"
     },
     {
+      "label": "SpecBand.tsx",
+      "file_type": "code",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L1",
+      "id": "src_components_specband_tsx",
+      "community": 15,
+      "norm_label": "specband.tsx"
+    },
+    {
+      "label": "specs",
+      "file_type": "code",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L11",
+      "id": "components_specband_specs",
+      "community": 15,
+      "norm_label": "specs"
+    },
+    {
+      "label": "SpecBand()",
+      "file_type": "code",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L18",
+      "id": "components_specband_specband",
+      "community": 15,
+      "norm_label": "specband()"
+    },
+    {
       "label": "NodeClock.tsx",
       "file_type": "code",
       "source_file": "src/components/NodeClock.tsx",
       "source_location": "L1",
       "id": "src_components_nodeclock_tsx",
-      "community": 32,
+      "community": 0,
       "norm_label": "nodeclock.tsx"
     },
     {
@@ -1134,7 +1350,7 @@
       "source_file": "src/components/NodeClock.tsx",
       "source_location": "L4",
       "id": "components_nodeclock_fmt",
-      "community": 32,
+      "community": 0,
       "norm_label": "fmt"
     },
     {
@@ -1143,7 +1359,7 @@
       "source_file": "src/components/NodeClock.tsx",
       "source_location": "L13",
       "id": "components_nodeclock_read",
-      "community": 32,
+      "community": 0,
       "norm_label": "read()"
     },
     {
@@ -1152,7 +1368,7 @@
       "source_file": "src/components/NodeClock.tsx",
       "source_location": "L19",
       "id": "components_nodeclock_nodeclock",
-      "community": 32,
+      "community": 0,
       "norm_label": "nodeclock()"
     },
     {
@@ -1210,10 +1426,19 @@
       "norm_label": "footer.tsx"
     },
     {
+      "label": "SOCIALS",
+      "file_type": "code",
+      "source_file": "src/components/Footer.tsx",
+      "source_location": "L9",
+      "id": "components_footer_socials",
+      "community": 0,
+      "norm_label": "socials"
+    },
+    {
       "label": "Footer()",
       "file_type": "code",
       "source_file": "src/components/Footer.tsx",
-      "source_location": "L8",
+      "source_location": "L17",
       "id": "components_footer_footer",
       "community": 0,
       "norm_label": "footer()"
@@ -1246,10 +1471,19 @@
       "norm_label": "odometer.tsx"
     },
     {
+      "label": "DIGITS",
+      "file_type": "code",
+      "source_file": "src/components/Odometer.tsx",
+      "source_location": "L8",
+      "id": "components_odometer_digits",
+      "community": 15,
+      "norm_label": "digits"
+    },
+    {
       "label": "OdometerProps",
       "file_type": "code",
       "source_file": "src/components/Odometer.tsx",
-      "source_location": "L7",
+      "source_location": "L10",
       "id": "components_odometer_odometerprops",
       "community": 15,
       "norm_label": "odometerprops"
@@ -1258,7 +1492,7 @@
       "label": "Odometer()",
       "file_type": "code",
       "source_file": "src/components/Odometer.tsx",
-      "source_location": "L11",
+      "source_location": "L18",
       "id": "components_odometer_odometer",
       "community": 15,
       "norm_label": "odometer()"
@@ -1350,88 +1584,88 @@
       "source_file": "src/components/Scene.tsx",
       "source_location": "L1",
       "id": "src_components_scene_tsx",
-      "community": 1,
+      "community": 32,
       "norm_label": "scene.tsx"
     },
     {
       "label": "SUN_POSITION",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L11",
+      "source_location": "L12",
       "id": "components_scene_sun_position",
-      "community": 1,
+      "community": 32,
       "norm_label": "sun_position"
     },
     {
       "label": "SUN_DIRECTION",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "id": "components_scene_sun_direction",
-      "community": 1,
+      "community": 32,
       "norm_label": "sun_direction"
     },
     {
       "label": "AtmosphereHalo()",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L195",
+      "source_location": "L196",
       "id": "components_scene_atmospherehalo",
-      "community": 1,
+      "community": 32,
       "norm_label": "atmospherehalo()"
     },
     {
       "label": "AtmosphereScatterLayer()",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L221",
+      "source_location": "L222",
       "id": "components_scene_atmospherescatterlayer",
-      "community": 1,
+      "community": 32,
       "norm_label": "atmospherescatterlayer()"
     },
     {
       "label": "LocationMarker()",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L280",
+      "source_location": "L281",
       "id": "components_scene_locationmarker",
-      "community": 1,
+      "community": 32,
       "norm_label": "locationmarker()"
     },
     {
       "label": "DotMatrixGlobe()",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L331",
+      "source_location": "L332",
       "id": "components_scene_dotmatrixglobe",
-      "community": 1,
+      "community": 32,
       "norm_label": "dotmatrixglobe()"
     },
     {
       "label": "ParallaxStars()",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L453",
+      "source_location": "L443",
       "id": "components_scene_parallaxstars",
-      "community": 1,
+      "community": 32,
       "norm_label": "parallaxstars()"
     },
     {
       "label": "CameraController()",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L494",
+      "source_location": "L482",
       "id": "components_scene_cameracontroller",
-      "community": 1,
+      "community": 32,
       "norm_label": "cameracontroller()"
     },
     {
       "label": "Scene()",
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
-      "source_location": "L515",
+      "source_location": "L503",
       "id": "components_scene_scene",
-      "community": 1,
+      "community": 32,
       "norm_label": "scene()"
     },
     {
@@ -1440,25 +1674,34 @@
       "source_file": "src/components/About.tsx",
       "source_location": "L1",
       "id": "src_components_about_tsx",
-      "community": 32,
+      "community": 0,
       "norm_label": "about.tsx"
     },
     {
       "label": "textToType",
       "file_type": "code",
       "source_file": "src/components/About.tsx",
-      "source_location": "L9",
+      "source_location": "L10",
       "id": "components_about_texttotype",
-      "community": 32,
+      "community": 0,
       "norm_label": "texttotype"
+    },
+    {
+      "label": "LitParagraphs()",
+      "file_type": "code",
+      "source_file": "src/components/About.tsx",
+      "source_location": "L17",
+      "id": "components_about_litparagraphs",
+      "community": 0,
+      "norm_label": "litparagraphs()"
     },
     {
       "label": "About()",
       "file_type": "code",
       "source_file": "src/components/About.tsx",
-      "source_location": "L15",
+      "source_location": "L30",
       "id": "components_about_about",
-      "community": 32,
+      "community": 0,
       "norm_label": "about()"
     },
     {
@@ -1471,31 +1714,67 @@
       "norm_label": "certifications.tsx"
     },
     {
-      "label": "certs",
+      "label": "shield()",
       "file_type": "code",
       "source_file": "src/components/Certifications.tsx",
-      "source_location": "L9",
-      "id": "components_certifications_certs",
+      "source_location": "L11",
+      "id": "components_certifications_shield",
       "community": 15,
-      "norm_label": "certs"
-    },
-    {
-      "label": "badges",
-      "file_type": "code",
-      "source_file": "src/components/Certifications.tsx",
-      "source_location": "L20",
-      "id": "components_certifications_badges",
-      "community": 15,
-      "norm_label": "badges"
+      "norm_label": "shield()"
     },
     {
       "label": "Certifications()",
       "file_type": "code",
       "source_file": "src/components/Certifications.tsx",
-      "source_location": "L54",
+      "source_location": "L17",
       "id": "components_certifications_certifications",
       "community": 15,
       "norm_label": "certifications()"
+    },
+    {
+      "label": "portfolio.ts",
+      "file_type": "code",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L1",
+      "id": "src_data_portfolio_ts",
+      "community": 15,
+      "norm_label": "portfolio.ts"
+    },
+    {
+      "label": "Badge",
+      "file_type": "code",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L3",
+      "id": "data_portfolio_badge",
+      "community": 15,
+      "norm_label": "badge"
+    },
+    {
+      "label": "certs",
+      "file_type": "code",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L11",
+      "id": "data_portfolio_certs",
+      "community": 15,
+      "norm_label": "certs"
+    },
+    {
+      "label": "badgeGroups",
+      "file_type": "code",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L22",
+      "id": "data_portfolio_badgegroups",
+      "community": 15,
+      "norm_label": "badgegroups"
+    },
+    {
+      "label": "stations",
+      "file_type": "code",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L106",
+      "id": "data_portfolio_stations",
+      "community": 15,
+      "norm_label": "stations"
     },
     {
       "label": "README.md",
@@ -3190,6 +3469,33 @@
       "norm_label": "code:json ({)"
     },
     {
+      "label": "stations",
+      "file_type": "code",
+      "source_file": "src/components/Experience.tsx",
+      "source_location": "L8",
+      "community": 15,
+      "norm_label": "stations",
+      "id": "components_experience_stations"
+    },
+    {
+      "label": "certs",
+      "file_type": "code",
+      "source_file": "src/components/Certifications.tsx",
+      "source_location": "L9",
+      "community": 15,
+      "norm_label": "certs",
+      "id": "components_certifications_certs"
+    },
+    {
+      "label": "badges",
+      "file_type": "code",
+      "source_file": "src/components/Certifications.tsx",
+      "source_location": "L20",
+      "community": 15,
+      "norm_label": "badges",
+      "id": "components_certifications_badges"
+    },
+    {
       "label": "IdleTelemetry()",
       "file_type": "code",
       "source_file": "src/components/Hero.tsx",
@@ -3203,7 +3509,7 @@
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
       "source_location": "L16",
-      "community": 1,
+      "community": 32,
       "norm_label": "createflaretexture()",
       "id": "components_scene_createflaretexture"
     },
@@ -3212,7 +3518,7 @@
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
       "source_location": "L38",
-      "community": 1,
+      "community": 32,
       "norm_label": "sunlensflare()",
       "id": "components_scene_sunlensflare"
     },
@@ -3221,7 +3527,7 @@
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
       "source_location": "L70",
-      "community": 1,
+      "community": 32,
       "norm_label": "sundisk()",
       "id": "components_scene_sundisk"
     },
@@ -3230,7 +3536,7 @@
       "file_type": "code",
       "source_file": "src/components/Scene.tsx",
       "source_location": "L108",
-      "community": 1,
+      "community": 32,
       "norm_label": "godrays()",
       "id": "components_scene_godrays"
     },
@@ -3257,7 +3563,7 @@
       "file_type": "code",
       "source_file": "src/components/Navbar.tsx",
       "source_location": "L9",
-      "community": 0,
+      "community": 16,
       "norm_label": "scrollto()",
       "id": "components_navbar_scrollto"
     },
@@ -3801,6 +4107,17 @@
       "target": "harshagv_github_io_package_scripts_preview"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "motion_globedirector_initglobedirector",
+      "target": "harshagv_github_io_package_scripts_build"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
@@ -4283,6 +4600,61 @@
       "target": "src_components_scrollkinetics_tsx"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_motion_globedirector_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "src_app_tsx",
+      "target": "motion_globedirector_initglobedirector",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_motion_scrollpolish_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "src_app_tsx",
+      "target": "motion_scrollpolish_initscrollpolish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_components_specband_tsx",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/App.tsx",
@@ -4302,6 +4674,159 @@
       "confidence_score": 1.0,
       "source": "src_main_tsx",
       "target": "src_app_tsx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/scrollPolish.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_motion_scrollpolish_ts",
+      "target": "motion_scrollpolish_nav_sections",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/scrollPolish.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "src_motion_scrollpolish_ts",
+      "target": "motion_scrollpolish_initscrollpolish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_globe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_scrollstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_pose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_leg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_legs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_mobile_hero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_mobile_legs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_desktop_hero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_initglobedirector",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/motion/globeDirector.ts",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "src_motion_globedirector_ts",
+      "target": "motion_globedirector_legbefore",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Scene.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_scene_tsx",
+      "target": "src_motion_globedirector_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Scene.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_scene_tsx",
+      "target": "motion_globedirector_globe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Scene.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_scene_tsx",
+      "target": "motion_globedirector_scrollstate",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -4352,9 +4877,9 @@
       "source_file": "src/components/Hero.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_components_hero_tsx",
-      "target": "src_components_lockon_tsx",
-      "confidence_score": 1.0
+      "target": "src_components_lockon_tsx"
     },
     {
       "relation": "imports_from",
@@ -4373,9 +4898,9 @@
       "source_file": "src/components/Hero.tsx",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_components_hero_tsx",
-      "target": "components_hero_threatradar",
-      "confidence_score": 1.0
+      "target": "components_hero_threatradar"
     },
     {
       "relation": "contains",
@@ -4445,9 +4970,9 @@
       "source_file": "src/components/Navbar.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_components_navbar_tsx",
-      "target": "src_components_sessionkey_tsx",
-      "confidence_score": 1.0
+      "target": "src_components_sessionkey_tsx"
     },
     {
       "relation": "contains",
@@ -4470,6 +4995,59 @@
       "target": "components_navbar_scrollto"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Experience.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_experience_tsx",
+      "target": "src_components_risktour_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Experience.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_experience_tsx",
+      "target": "src_data_portfolio_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Experience.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_experience_tsx",
+      "target": "data_portfolio_stations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Experience.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_components_experience_tsx",
+      "target": "components_experience_spotlight",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Experience.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_experience_tsx",
+      "target": "components_experience_experience"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/components/Experience.tsx",
@@ -4482,12 +5060,62 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/components/Experience.tsx",
-      "source_location": "L18",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L8",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_experience_tsx",
-      "target": "components_experience_experience"
+      "source": "src_components_risktour_tsx",
+      "target": "components_risktour_principles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "src_components_risktour_tsx",
+      "target": "components_risktour_noise",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "src_components_risktour_tsx",
+      "target": "components_risktour_signal_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "src_components_risktour_tsx",
+      "target": "components_risktour_resources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "src_components_risktour_tsx",
+      "target": "components_risktour_riskvisual",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/RiskTour.tsx",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "src_components_risktour_tsx",
+      "target": "components_risktour_risktour",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -4576,9 +5204,9 @@
       "source_file": "src/components/SessionKey.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_components_sessionkey_tsx",
-      "target": "components_sessionkey_hx",
-      "confidence_score": 1.0
+      "target": "components_sessionkey_hx"
     },
     {
       "relation": "contains",
@@ -4586,9 +5214,9 @@
       "source_file": "src/components/SessionKey.tsx",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_components_sessionkey_tsx",
-      "target": "components_sessionkey_sessionkey",
-      "confidence_score": 1.0
+      "target": "components_sessionkey_sessionkey"
     },
     {
       "relation": "contains",
@@ -4596,8 +5224,83 @@
       "source_file": "src/components/LockOn.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_components_lockon_tsx",
-      "target": "components_lockon_lockon",
+      "target": "components_lockon_lockon"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_specband_tsx",
+      "target": "src_components_odometer_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_specband_tsx",
+      "target": "src_data_portfolio_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_specband_tsx",
+      "target": "data_portfolio_certs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_specband_tsx",
+      "target": "data_portfolio_badgegroups",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_specband_tsx",
+      "target": "data_portfolio_stations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_components_specband_tsx",
+      "target": "components_specband_specs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/SpecBand.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_components_specband_tsx",
+      "target": "components_specband_specband",
       "confidence_score": 1.0
     },
     {
@@ -4629,6 +5332,17 @@
       "confidence_score": 1.0,
       "source": "src_components_nodeclock_tsx",
       "target": "components_nodeclock_nodeclock"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Footer.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_footer_tsx",
+      "target": "src_components_nodeclock_tsx",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -4698,8 +5412,18 @@
       "source_file": "src/components/Footer.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_components_footer_tsx",
-      "target": "src_components_tcphandshake_tsx",
+      "target": "src_components_tcphandshake_tsx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Footer.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_components_footer_tsx",
+      "target": "components_footer_socials",
       "confidence_score": 1.0
     },
     {
@@ -4732,6 +5456,16 @@
       "confidence_score": 1.0,
       "source": "src_components_noise_tsx",
       "target": "components_noise_noise"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Odometer.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_components_odometer_tsx",
+      "target": "components_odometer_digits",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -4810,9 +5544,9 @@
       "source_file": "src/components/TcpHandshake.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_components_tcphandshake_tsx",
-      "target": "components_tcphandshake_tcphandshake",
-      "confidence_score": 1.0
+      "target": "components_tcphandshake_tcphandshake"
     },
     {
       "relation": "contains",
@@ -4968,11 +5702,85 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/components/About.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "src_components_about_tsx",
+      "target": "components_about_litparagraphs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/About.tsx",
       "source_location": "L14",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "src_components_about_tsx",
       "target": "components_about_about"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Certifications.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_certifications_tsx",
+      "target": "src_data_portfolio_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Certifications.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_certifications_tsx",
+      "target": "data_portfolio_certs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Certifications.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_certifications_tsx",
+      "target": "data_portfolio_badgegroups",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Certifications.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_certifications_tsx",
+      "target": "data_portfolio_badge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Certifications.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_components_certifications_tsx",
+      "target": "components_certifications_shield",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Certifications.tsx",
+      "source_location": "L54",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_certifications_tsx",
+      "target": "components_certifications_certifications"
     },
     {
       "relation": "contains",
@@ -4997,12 +5805,42 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/components/Certifications.tsx",
-      "source_location": "L54",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_certifications_tsx",
-      "target": "components_certifications_certifications"
+      "source": "src_data_portfolio_ts",
+      "target": "data_portfolio_badge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_data_portfolio_ts",
+      "target": "data_portfolio_certs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "src_data_portfolio_ts",
+      "target": "data_portfolio_badgegroups",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/portfolio.ts",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "src_data_portfolio_ts",
+      "target": "data_portfolio_stations",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -6706,5 +7544,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "e30c84736b35e9d093baab4f06e9cb40755de5f7"
+  "built_at_commit": "f097a1847bbe6619bd97ff24d65104e583d6c423"
 }

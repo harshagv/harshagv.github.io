@@ -10,12 +10,12 @@
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/App.tsx": {
-    "mtime": 1789039460.6592927,
-    "ast_hash": "29c1e082c3d50f7a6bec62531f67e265",
+    "mtime": 1794334656.9396594,
+    "ast_hash": "2d1cb00cfeedae8cfe729171bc45a86c",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/main.tsx": {
-    "mtime": 1774363836.9013512,
+    "mtime": 1793218475.0096476,
     "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
     "semantic_hash": ""
   },
@@ -25,18 +25,18 @@
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/Hero.tsx": {
-    "mtime": 1793216369.9815347,
-    "ast_hash": "f352fd0519b6130ec9fe429fea408d9d",
+    "mtime": 1793990325.3425832,
+    "ast_hash": "a88fdf359588a05f942e8b773415178a",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/Navbar.tsx": {
-    "mtime": 1793216677.6361108,
-    "ast_hash": "1b9a3b125c43a512de6b132b96e0cd7d",
+    "mtime": 1794334656.9405313,
+    "ast_hash": "5d154bd1cfb8f0c77108e671cc3dc6ff",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/Experience.tsx": {
-    "mtime": 1783262760.3191092,
-    "ast_hash": "73feb7cfbc01f732402a311d4dc35506",
+    "mtime": 1794334656.940132,
+    "ast_hash": "294963ed1e2014f03a5a85d28498c96f",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/SplitText.tsx": {
@@ -65,8 +65,8 @@
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/Footer.tsx": {
-    "mtime": 1793217320.6441667,
-    "ast_hash": "51aa4ae9226820c44c48412a93594f50",
+    "mtime": 1793219981.6048841,
+    "ast_hash": "09962593d2af7fd8800ab37aee24aff7",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/Noise.tsx": {
@@ -75,28 +75,28 @@
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/Odometer.tsx": {
-    "mtime": 1783262033.975114,
-    "ast_hash": "1868530fd2284b3dc1d396204696a2bd",
+    "mtime": 1797617273.0838501,
+    "ast_hash": "0ef3fd916342fadff2ec5e581c89610d",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/ScrollKinetics.tsx": {
-    "mtime": 1793212926.4376304,
-    "ast_hash": "806e4119858153dcabf0a0ce2a71df04",
+    "mtime": 1793990325.3441935,
+    "ast_hash": "5592646fedc4ae491ac1f645987c030a",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/Scene.tsx": {
-    "mtime": 1793216184.1401064,
-    "ast_hash": "59026db23283461ab19a98c104827a24",
+    "mtime": 1794334656.9413733,
+    "ast_hash": "ab53a207c501201887a9ddcdfba9bd18",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/About.tsx": {
-    "mtime": 1793211967.6773522,
-    "ast_hash": "c7898326f209023841cf4fa722813641",
+    "mtime": 1793990325.3414993,
+    "ast_hash": "047cc47bf1d37c0f71bab6bd3ee08b0c",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/components/Certifications.tsx": {
-    "mtime": 1783262049.9212115,
-    "ast_hash": "6eacaee1c63bf98a960147c20448302a",
+    "mtime": 1793990325.3418639,
+    "ast_hash": "c4cd877e36b80a0fce5c3c452f059e9e",
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/index.html": {
@@ -280,8 +280,33 @@
     "semantic_hash": ""
   },
   "/Users/harshagv/Documents/harshagv.github.io/src/assets/sydney-harbourscape.png": {
-    "mtime": 1793213308.9051025,
-    "ast_hash": "fa8512aa17a875ab12ad15cf32934652",
+    "mtime": 1793219565.6189594,
+    "ast_hash": "da0518ef03ac914a733a1dca9685ccee",
+    "semantic_hash": ""
+  },
+  "/Users/harshagv/Documents/harshagv.github.io/src/motion/scrollPolish.ts": {
+    "mtime": 1793990325.3458166,
+    "ast_hash": "c751bf4d64ca2fb206a234fa1b169efb",
+    "semantic_hash": ""
+  },
+  "/Users/harshagv/Documents/harshagv.github.io/src/motion/globeDirector.ts": {
+    "mtime": 1794334656.9424295,
+    "ast_hash": "0472c93fcbaf9b840d14539db7cf8ee9",
+    "semantic_hash": ""
+  },
+  "/Users/harshagv/Documents/harshagv.github.io/src/components/RiskTour.tsx": {
+    "mtime": 1794334656.940923,
+    "ast_hash": "6397b73b952424d6d884cbce008c8a17",
+    "semantic_hash": ""
+  },
+  "/Users/harshagv/Documents/harshagv.github.io/src/components/SpecBand.tsx": {
+    "mtime": 1797617273.0871096,
+    "ast_hash": "10cce5d872079508ea166d845994f3d2",
+    "semantic_hash": ""
+  },
+  "/Users/harshagv/Documents/harshagv.github.io/src/data/portfolio.ts": {
+    "mtime": 1793990325.3447628,
+    "ast_hash": "96eada678f87f8c4e400d176ecf781e6",
     "semantic_hash": ""
   }
 }
