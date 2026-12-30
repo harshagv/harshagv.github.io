@@ -52,6 +52,9 @@ const RollingText: React.FC<{ titles: string[] }> = ({ titles }) => {
   );
 };
 
+// Side padding eases from 32px down to 16px below 420px wide, so both outlined buttons fit on one line.
+const OUTLINE_BUTTON = 'px-[clamp(1rem,calc((100vw-293px)/4),2rem)] py-4 bg-transparent border border-[var(--color-accent)]/40 text-white font-mono uppercase tracking-widest text-sm font-bold rounded-lg hover:bg-[var(--color-accent)]/10 hover:border-[var(--color-accent)]/70 transition-colors cursor-pointer whitespace-nowrap';
+
 const Hero: React.FC = () => {
   const container: Variants = {
     hidden: { opacity: 0 },
@@ -139,7 +142,7 @@ const Hero: React.FC = () => {
 
           <motion.div
             variants={item}
-            className="mt-12 flex flex-col sm:flex-row items-start sm:items-center gap-6 pointer-events-auto"
+            className="mt-12 flex flex-wrap items-center gap-x-3 gap-y-6 sm:gap-x-6 pointer-events-auto"
           >
             <MagneticButton intensity={0.4}>
               <LockOn>
@@ -169,10 +172,18 @@ const Hero: React.FC = () => {
               <LockOn>
               <button
                 onClick={() => window.dispatchEvent(new CustomEvent('open-terminal'))}
-                className="px-8 py-4 bg-transparent border border-[var(--color-accent)]/40 text-white font-mono uppercase tracking-widest text-sm font-bold rounded-lg hover:bg-[var(--color-accent)]/10 hover:border-[var(--color-accent)]/70 transition-colors cursor-pointer"
+                className={OUTLINE_BUTTON}
               >
                 Access Terminal
               </button>
+              </LockOn>
+            </MagneticButton>
+
+            <MagneticButton intensity={0.4}>
+              <LockOn>
+              <a href="mailto:harsha.gv29@gmail.com" title="harsha.gv29@gmail.com" className={`inline-block ${OUTLINE_BUTTON}`}>
+                Email me
+              </a>
               </LockOn>
             </MagneticButton>
           </motion.div>
