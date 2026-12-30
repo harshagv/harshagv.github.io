@@ -32,14 +32,16 @@ const RollingText: React.FC<{ titles: string[] }> = ({ titles }) => {
     return () => clearInterval(interval);
   }, [titles.length]);
 
+  const noGpu = typeof document !== 'undefined' && document.documentElement.classList.contains('no-gpu');
+
   return (
     <div className="relative overflow-hidden h-[1.3em] inline-flex items-center align-bottom">
       <AnimatePresence mode="popLayout">
         <motion.div
           key={index}
-          initial={{ y: '120%', opacity: 0, filter: 'blur(8px)' }}
-          animate={{ y: 0, opacity: 1, filter: 'blur(0px)' }}
-          exit={{ y: '-120%', opacity: 0, filter: 'blur(8px)' }}
+          initial={noGpu ? { y: '120%', opacity: 0 } : { y: '120%', opacity: 0, filter: 'blur(8px)' }}
+          animate={noGpu ? { y: 0, opacity: 1 } : { y: 0, opacity: 1, filter: 'blur(0px)' }}
+          exit={noGpu ? { y: '-120%', opacity: 0 } : { y: '-120%', opacity: 0, filter: 'blur(8px)' }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="whitespace-nowrap"
         >

@@ -1,12 +1,10 @@
-import { useState, useEffect, useRef, Suspense } from 'react';
-import { Loader } from '@react-three/drei';
-import { Canvas } from '@react-three/fiber';
+import { Component, lazy, useState, useEffect, useRef, Suspense } from 'react';
+import type { ReactNode } from 'react';
 import Lenis from 'lenis';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import Scene from './components/Scene';
 import About from './components/About';
 import Experience from './components/Experience';
 import Certifications from './components/Certifications';
@@ -20,6 +18,33 @@ import { AnimatePresence } from 'framer-motion';
 import { initGlobeDirector } from './motion/globeDirector';
 import { initScrollPolish } from './motion/scrollPolish';
 import SpecBand from './components/SpecBand';
+import { pickGlobeMode } from './utils/gpu';
+import type { GlobeMode } from './utils/gpu';
+
+// three.js + R3F load in their own chunk, for either renderer.
+const GlobeBackdrop = lazy(() => import('./components/GlobeBackdrop'));
+
+/** Without hardware WebGL, html.no-gpu turns off CSS blurs, which are slow to composite on the CPU. */
+const markGpu = (mode: GlobeMode) => document.documentElement.classList.toggle('no-gpu', mode !== 'webgl');
+
+class GlobeErrorBoundary extends Component<
+  { onError: () => void; children: ReactNode },
+  { hasError: boolean }
+> {
+  state = { hasError: false };
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  componentDidCatch() {
+    this.props.onError();
+  }
+
+  render() {
+    return this.state.hasError ? null : this.props.children;
+  }
+}
 
 gsap.registerPlugin(ScrollTrigger);
 // iOS Safari resizes the viewport as its toolbar collapses; refreshing every ScrollTrigger on that
@@ -28,7 +53,19 @@ ScrollTrigger.config({ ignoreMobileResize: true });
 
 function App() {
   const [booted, setBooted] = useState(false);
+  // Decided before the first render so children (BootSequence, Hero…) already see html.no-gpu.
+  const [globeMode, setGlobeMode] = useState<GlobeMode>(() => {
+    const mode = pickGlobeMode();
+    markGpu(mode);
+    return mode;
+  });
   const lenisRef = useRef<Lenis | null>(null);
+
+  useEffect(() => { markGpu(globeMode); }, [globeMode]);
+
+  // WebGL failed (context creation threw, or the context was lost): same scene on the CPU.
+  // If the CPU renderer fails too (no 2D canvas), show no globe rather than a broken one.
+  const downgrade = () => setGlobeMode((m) => (m === 'webgl' ? 'software' : 'none'));
 
   useEffect(() => {
     const lenis = new Lenis({
@@ -100,24 +137,15 @@ function App() {
           }}
         />
 
-        {/* WEBGL LAYER (Z: -1) -> 3D WebGL Orbiting Star-field and Astrolabe over the top */}
+        {/* BACKDROP LAYER (Z: -1) -> 3D globe + starfield: hardware WebGL, or the same scene on the CPU */}
         <div className="fixed inset-0 w-full h-full z-[-1] pointer-events-none">
-          <Canvas 
-            dpr={[1, 2]} 
-            camera={{ position: [0, 0, 8], fov: 45 }} 
-            eventSource={document.body} 
-            eventPrefix="client"
-            role="img"
-            aria-label="Interactive 3D Earth Globe"
-          >
-            <Suspense fallback={null}>
-              <Scene />
-            </Suspense>
-          </Canvas>
-          <Loader 
-            dataInterpolation={(p) => `Loading Globe ${p.toFixed(0)}%`}
-            initialState={(active) => active}
-          />
+          {globeMode !== 'none' && (
+            <GlobeErrorBoundary key={globeMode} onError={downgrade}>
+              <Suspense fallback={null}>
+                <GlobeBackdrop mode={globeMode} onContextLost={downgrade} />
+              </Suspense>
+            </GlobeErrorBoundary>
+          )}
         </div>
 
         {/* DOM Foreground Content */}

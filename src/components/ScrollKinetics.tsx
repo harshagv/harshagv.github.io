@@ -41,9 +41,10 @@ const ScrollKinetics: React.FC = () => {
             },
         });
 
+        const noGpu = document.documentElement.classList.contains('no-gpu');
         tl.fromTo(sceneRef.current,
-            { opacity: 0, filter: 'blur(20px)' },
-            { opacity: 1, filter: 'blur(0px)', duration: 0.15, ease: 'power2.out' },
+            noGpu ? { opacity: 0 } : { opacity: 0, filter: 'blur(20px)' },
+            noGpu ? { opacity: 1, duration: 0.15, ease: 'power2.out' } : { opacity: 1, filter: 'blur(0px)', duration: 0.15, ease: 'power2.out' },
             0
         );
 
@@ -184,8 +185,7 @@ const ScrollKinetics: React.FC = () => {
                     <div
                         className="absolute inset-0"
                         style={{
-                            background: 'radial-gradient(circle, rgba(0,255,102,0.6) 0%, transparent 70%)',
-                            filter: 'blur(8px)',
+                            background: 'radial-gradient(circle, rgba(0,255,102,0.5) 0%, transparent 72%)',
                         }}
                     />
                 </div>

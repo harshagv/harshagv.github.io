@@ -122,10 +122,12 @@ const BootSequence: React.FC<{ onComplete: () => void }> = ({ onComplete }) => {
   const currentLine = lines[lines.length - 1] || '';
   const previousLines = lines.slice(0, -1);
 
+  const noGpu = typeof document !== 'undefined' && document.documentElement.classList.contains('no-gpu');
+
   return (
     <motion.div
       initial={{ opacity: 1 }}
-      exit={{ opacity: 0, scale: 1.05, filter: "blur(10px)" }}
+      exit={noGpu ? { opacity: 0, scale: 1.03 } : { opacity: 0, scale: 1.05, filter: "blur(10px)" }}
       transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
       className="fixed inset-0 z-[9999] bg-[#050505] flex flex-col items-center justify-center p-8 pointer-events-auto"
     >
